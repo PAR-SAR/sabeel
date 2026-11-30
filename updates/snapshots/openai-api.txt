@@ -2,6 +2,9 @@ For the complete documentation index, see [llms.txt]. Markdown versions of docum
 The latest features and updates to the OpenAI API.
 Upcoming deprecations are listed on the [deprecations page].
 November, 2026
+Update · Model: chat-latest
+Feature · Model: gpt-6.2-astra-healthcare · Model: gpt-6.2-sol-healthcare · Model: gpt-6-astra-healthcare · Model: gpt-6.1-sol-healthcare · API: v1/responses
+Released [Healthcare model configurations] for the Responses API, pairing select OpenAI models with a harness tailored to clinical questions. When the model uses [web search], it searches a dedicated index of medical sources.
 Feature · Model: gpt-live-1.1 · API: v1/live/sessions
 [GPT-Live-1.1] improves pronunciation, accent consistency, and transcription in multilingual voice conversations. Use `gpt-live-1.1` in an existing Live session configuration and [describe in plain language when to delegate] to your backend.
 [Configure standby] for GPT-Live-1 and GPT-Live-1.1 WebRTC sessions to pause inference during inactivity and resume when someone speaks.
@@ -52,7 +55,6 @@ You can now [pre-warm an OpenAI-hosted sandbox] before attaching it to an Agents
 OpenAI-hosted sandbox compute is now billed during active turns. You no longer pay for idle time between turns.
 Feature · Model: gpt-6.1-sol · API: v1/responses
 Added [Ultrafast mode] for [GPT-6.1 Sol] in the Responses API. Use `gpt-6.1-sol` with `service_tier: "ultrafast"` to reduce the time between generated output tokens. It is available to all API users, subject to rate limits, with global processing and US and EU data residency. See [Ultrafast pricing].
-Update · Model: chat-latest
 Feature · Model: gpt-6-luna · API: v1/decisions
 Released the [Decisions API] in beta with `gpt-6-luna`. Turn text and images into typed answers 10x faster than the Responses API.
 Simplified API usage tiers from five to three: Build, Launch, and Grow. Organizations automatically upgrade as total credit purchases reach tier minimums. See [usage tiers] for monthly usage limits and how to view rate limits for each model.
