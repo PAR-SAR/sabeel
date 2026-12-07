@@ -1,6 +1,11 @@
 For the complete documentation index, see [llms.txt]. Markdown versions of documentation pages are available by appending `.md` to the page URL.
 The latest features and updates to the OpenAI API.
 Upcoming deprecations are listed on the [deprecations page].
+December, 2026
+Feature · API: v1/organization · API: v1/organization/service_tier_settings · API: v1/organization/api_key_settings
+Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.
+Manage these settings through the [Admin API], the [OpenAI CLI], supported [OpenAI SDKs], or the [OpenAI Terraform provider].
+Released [Health alerts] which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.
 November, 2026
 Update · Model: chat-latest
 Feature · Model: gpt-6.2-astra-healthcare · Model: gpt-6.2-sol-healthcare · Model: gpt-6-astra-healthcare · Model: gpt-6.1-sol-healthcare · API: v1/responses
@@ -166,7 +171,7 @@ Released [Secure MCP Tunnel] for enterprise customers. Secure MCP Tunnel lets su
 You can now manage multiple IP allowlists and apply each one at the project level or across the whole organization. To configure them, go to [Settings > Security > IP allowlist].
 Update · Model: dall-e-2 · Model: dall-e-3 · API: v1/realtime
 Deprecated DALL·E model snapshots and the Realtime API Beta.
-DALL·E model snapshots `dall-e-2` and `dall-e-3` were deprecated and removed from the API on May 12, 2026. We recommend using `gpt-image-2`, `gpt-image-1`, or `gpt-image-1-mini` instead.
+DALL·E model snapshots `dall-e-2` and `dall-e-3` were deprecated and removed from the API on May 12, 2026. See the [image generation guide] for supported models.
 The Realtime API Beta was deprecated and removed from the API on May 12, 2026. If you are still using the beta interface, migrate to the released Realtime API. See [the migration guide] and the full [deprecations page].
 Added `return_token_budget` for the Responses API [web search tool]. Use it to opt in to longer GPT-5+ reasoning web search runs for high-effort research and evaluation workloads.
 Feature · Model: gpt-realtime-2 · Model: gpt-realtime-translate · Model: gpt-realtime-whisper · API: v1/realtime · API: v1/realtime/translations · API: v1/realtime/transcription_sessions
