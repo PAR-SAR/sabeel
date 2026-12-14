@@ -9,64 +9,67 @@ Claude FableClaude HaikuClaude MythosClaude OpusClaude Sonnet
 Data scienceDesignEngineeringFinanceIT and adminsLegalMarketingOperationsSalesSecurity
 Account type
 APIEnterpriseIndividualTeam
-Inference hooks can now check uploaded files
-File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.
-BetaSecurity and complianceClaude+2
-Manage the Claude Platform with Terraform
-The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.
-BetaClaude PlatformClaude Managed Agents+3
-Control mobile app access for your organization
-Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.
-Generally availableAdmin controlsClaude+4
-Block files and email by sensitivity label, now generally available
-Sensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.
-Generally availablePluginsSecurity and compliance+6
-Access to Claude Science is moving into Claude
-Access to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.
-BetaClaudeClaude Science+4
-Claude Design has moved into Claude
-Claude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.
-ArtifactsDesignClaude+3
-Claude Managed Agents for Amazon Bedrock is now available in beta
-Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.
-BetaClaude PlatformClaude Managed Agents+2
-Claude is now available on Apple Watch
-Talk with Claude from your wrist. Claude for Apple Watch is available on all plans.
-Generally availableVoiceClaude+4
-Claude auto-connect is now generally available
-Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.
+Get updates by RSS
+Dec 13, 2026
+Ask about your VS Code terminal
+You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.
+Claude CodeIDEEngineering
+Dec 12, 2026
+Also shipped this week: December 7–11
+Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).
+Dec 11, 2026
+Dispatch in Claude Cowork is now retired
+Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.
+DeprecatedClaudeDesktop+3
+Claude status page uptime now measured by successful requests
+Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.
+ClaudeClaude PlatformClaude Code
+Dec 10, 2026
+Accept artifact invites with your existing Claude account
+You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.
+ArtifactsClaudeIndividual
+Claude Duet is out of research preview
+Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.
+ClaudeClaude DuetIndividual+1
+Organization settings has a new menu
+On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.
+Admin controlsClaudeTeam+1
+Admin API for project tags is now available
+Claude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.
+BetaAdmin controlsClaude+2
+Unified Claude now works with your own encryption keys
+Unified Claude now works with customer-managed encryption keys (CMEK).
+Generally availableSecurity and complianceClaude+3
+Async tools let Claude keep working while tools run
+Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.
+Generally availableClaude PlatformClaude Managed Agents+2
+Auto mode for custom tools in Claude Managed Agents
+Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.
+BetaSecurity and complianceClaude Platform+4
+IP Allowlist API is now available in beta
+Claude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.
+BetaAdmin controlsSecurity and compliance+6
+Explore is now in beta
+Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.
+BetaArtifactsClaude+2
+Manage connector requests through the APIs
+In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.
+BetaPluginsAdmin controls+5
+Security Center is now generally available
+Security Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.
+Generally availableSecurity and complianceAdmin controls+4
+Compliance API now shows Microsoft Purview sensitivity labels in beta
+In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.
+BetaSecurity and complianceClaude+3
+Microsoft 365 connector write tools turning on by default
+Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.
 Generally availablePluginsAdmin controls+4
-Nov 30, 2026
-Plugins page starts rolling out to Team plans
-The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.
-Generally availablePluginsClaude+3
-Claude Sonnet 4.5 is now retired
-Requests to Claude Sonnet 4.5 on the Claude API now return an error. Move any app that still calls it to Claude Sonnet 5.5.
-DeprecatedClaude PlatformClaude Sonnet+2
-Projects is now in beta on Team and Enterprise
-The new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.
-BetaProjectsClaude+4
-Nov 24, 2026
-Claude Security plugin triages findings
-The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.
-BetaPluginsClaude Code+7
-Claude Sonnet 4.6 leaves the model selector December 8
-Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.
-DeprecatedClaudeClaude Sonnet+1
-Install Claude artifacts as apps
-Install a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.
-BetaArtifactsClaude+4
-Quiz, translation, and link cards on mobile
-The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.
-Generally availableClaudeMobile
-MCP servers now deliver skills
-In beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.
-BetaPluginsClaude+2
-MCP tools start background tasks
-With a connector that supports tasks, an MCP tool call can now start a background task in new chats in the unified Claude experience and in Claude Code on the web, and Claude picks up the result when it's ready.
-Generally availablePluginsClaude+5
-MCP elicitation is now generally available
-MCP servers can pause a call to ask you for input with a form or a link, now generally available on Pro, Max, and Ultra plans.
-Monthly recap is now available on mobile
-Your monthly recap of how you work with Claude is now generally available, including in the iPhone and Android apps.
-Generally availableClaudeMobile+1
+Claude Tag in Slack is now generally available
+Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.
+Generally availableClaudeClaude Tag+3
+Workload Authorization Grant is now available in beta
+Give each agent in Claude Tag its own short-lived credential for your systems, in place of a shared API key.
+BetaClaudeClaude Tag+2
+Centralized management is now generally available
+Centralized management is out of beta and now generally available, with support for more than one identity provider per company.
+Generally availableAdmin controlsClaude+4

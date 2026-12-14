@@ -1,162 +1,178 @@
-# AI updates check: 2026-12-07
+# AI updates check: 2026-12-14
 
 ## ChatGPT app
 
 Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 
-- December 4, 2026
-- Composer predictions for ChatGPT Pro
-- Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead.
-- For personal ChatGPT Pro users aged 18 and older in supported regions, predictions remain available in local and SSH threads in the Codex desktop app. We’re gradually expanding access to Codex cloud threads and to ChatGPT Work on desktop, web, and mobile.
-- Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message.
-- December 3, 2026
-- Tax Checkup in ChatGPT
-- Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.
-- Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro users in the U.S. To start, ask ChatGPT to run a tax checkup.
-- Tax Checkup does not file your return or make payments for you. Make sure to check important details against your records, and consult a qualified tax professional if you need advice about your situation.
-- For more information, see: Finances in ChatGPT.
-- Edit plugins directly in ChatGPT
-- You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions. For example, you can open a skill and update a single instruction or correct a detail in a reference file. The visual editor also lets you rename the plugin, change its description, and add or remove skills.
-- Open Plugins, choose a plugin you have permission to edit, and select Edit from the more options menu (•••). You can still describe changes in chat.
-- Learn more about editing plugins.
-- December 2, 2026
-- Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland
-- Dots are available to ChatGPT Plus users aged 18 and older in supported regions. ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland.
-- Your dot is a proactive assistant in ChatGPT that can keep working between conversations. For example, it can flag a price increase and help you negotiate a reduction, flag a schedule conflict you didn’t notice, or take on ongoing responsibilities like managing your sales tracker.
-- We’re also rolling out the Activity view for your dot, which lets you see what your dot is working on, what it’s already done, and what it’s keeping an eye on in the background. Now, when your dot uses its cloud computer, you can follow along right in the conversation. And with your approval, it can also sign in to supported websites using logins saved in your ChatGPT Password Manager, connected 1Password vault, or your local password manager on iOS and Android.
-- Eligible Plus and Pro users in the US can use ChatGPT Wallet as soon as they have a dot.
-- To get started, open chatgpt.com/dots in a desktop browser or find your dot in the ChatGPT desktop or mobile app. Learn how to set up your dot and connect apps.
-- An updated ChatGPT mobile experience
-- We’re also gradually rolling out an updated mobile experience to ChatGPT Plus, Pro, and Business users, including those on iPhone Duo. You can pin your favorite features to the tab bar and open the More tab to discover more of what ChatGPT can do.
-- Sign in to websites with 1Password in ChatGPT Work and dots
-- You can now use 1Password with ChatGPT Work on ChatGPT Plus, Pro, and Business. If you have a dot, you can also use 1Password when your dot asks you to sign in. When 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model.
-- When you’re prompted to sign in, select 1Password. You can connect a personal 1Password account hosted on 1password.com during sign-in or in Settings > Passwords. You can disconnect 1Password at any time. For step-by-step instructions, see Using cloud browser in ChatGPT.
-- The updated Salesforce plugin brings more sales, marketing, and revenue operations work into ChatGPT. If your workspace has access, you can use the Salesforce data and workflows your team already works with.
-- Sales Cloud. Review deals at risk, prepare for customer meetings, draft follow-ups, and prepare updates to opportunities.
-- Marketing Cloud. Draft targeted campaigns for review, assess performance, and identify what to improve.
-- Revenue Cloud. Use Salesforce product and pricing data to build or revise quotes and route them through Salesforce for approval.
-- Use the Salesforce plugin across ChatGPT, in voice or with your dot. For example, you can talk through what’s changed on an account using voice in ChatGPT, then ask your dot to keep the meeting brief up to date and flag changes in Slack. Access to individual workflows, voice, and dots depends on your plan and workspace settings.
-- Workspace admins control access to the plugin and which tools can change records. Salesforce still applies the connected account’s permissions, validation rules, and required approvals.
-- Review proposed record changes and follow any confirmation prompts.
-- Open the Salesforce plugin in your ChatGPT workspace and connect your Salesforce account if prompted. If your team already uses the plugin, ask your admin to review allowed tools and how new tools are enabled. Read more about the salesforce plugin.
-- December 1, 2026
-- Find movies and showtimes in ChatGPT
-- ChatGPT can now help you find movies playing nearby, compare theaters and showtimes, and open ticket links on the provider’s website. Ask about a movie, theater, or location to plan your next trip to the movies.
-- Movie search is rolling out gradually in the United States on ChatGPT Free, Go, and Plus, and when you’re not signed in. It may not be available to everyone yet. You don’t need to connect to a ticket-provider account to search. Ticket purchases happen on Fandango; ChatGPT does not buy tickets or reserve seats.
-- For more information, see Searching the web with ChatGPT.
-- Buy gift cards directly in ChatGPT
-- We’re introducing a new way to buy digital gift cards directly in ChatGPT, alongside existing retailer options.
-- This is rolling out in the United States on ChatGPT web and desktop. When Buy a gift card appears in Settings, choose an amount and design, then send your gift card. Recipients can redeem their gift card at chatgpt.com/redeem and use the balance for eligible subscription and credit purchases on ChatGPT web.
-- Learn how to buy and redeem OpenAI gift cards.
-- November 30, 2026
-- Find live events in ChatGPT
-- ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows. Search for events in a city or at a venue, review the event details, and follow a ticket-provider link to buy tickets on the provider’s website. Live event results or ticket links do not reserve a ticket; purchases must be completed to secure a ticket.
-- Live event search is rolling out gradually in the United States for paid and free ChatGPT users, excluding Teams, Business, and Enterprise.
+- December 11, 2026
+- GPT-6.3 Astra in ChatGPT
+- We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes.
+- Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /model in the CLI. On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra selection in Work. An existing conversation may still show GPT-6.2 Astra, especially on mobile - check the model picker to see if you can switch.
+- Read more about models in ChatGPT and ChatGPT Work and Codex.
+- Analyze uploaded videos with GPT-6.3 Astra
+- With GPT-6.3 Astra, you can ask about what you see and hear in an uploaded video. Try attaching a screen recording and asking what changed on screen just before an alert sounded. Include a timestamp and check important details against the original recording. Analysis can be incomplete or inaccurate, and audio support varies by model and client.
+- Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans. Access to audio and video analysis can differ between Work and Codex, even on the same account. In a managed workspace, access can also depend on your workspace settings.
+- For supported file formats and troubleshooting, see Analyze uploaded videos with Video Understanding.
+- Analyze uploaded audio with GPT-6.3 Astra
+- Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans. Access to audio can differ between Work and Codex.
+- In ChatGPT Work or Codex on the ChatGPT desktop app, start a new conversation with GPT‑6.3 Astra and attach an audio file. Try asking, “Where does background noise make the conversation hard to follow?” If two people talk over each other, ask Astra to listen to that exchange again.
+- If you have access to Video Understanding, attach a screen recording and ask what changed on screen just before an alert sounded. Include a timestamp to help Astra find the moment. Check important details against the original recording.
+- For supported file formats and troubleshooting, see Analyze uploaded audio with Audio Understanding.
+- Advanced and Standard Voice retired in ChatGPT
+- As previously announced, we’ve retired Advanced and Standard Voice. ChatGPT Voice now uses GPT-Live by default.
+- How to use Voice with video
+- Eligible subscribers can still share live video or their screen in the ChatGPT app for iOS and Android.
+- Tap Voice (the waveform icon) to start a conversation.
+- Tap the plus (+) button, then More.
+- Choose Live video to share what your camera sees, or Share screen to show what’s on your screen.
+- If you’re using an older version of the ChatGPT app on iOS or Android, you may be prompted to update your settings or the app before starting a voice conversation.
+- These features still use Advanced Voice. You don’t need to change your settings. Learn more.
+- December 10, 2026
+- Shop your ChatGPT Images Designs and Merchandise
+- Now you can order custom gifts with designs you create using ChatGPT Images.
+- Create a new image on Instant by describing an idea or uploading a photo.
+- On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop. Don’t see the option? Ask “How can I order this?” in the same chat.
+- Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout.
+- Ordering is rolling out in the U.S. only. It’s available for new images created in that chat. To use an existing image, upload it or choose it from your Library and ask ChatGPT to recreate it. Not all product types are supported, and we’re working to expand the catalog over time.
+- December 9, 2026
+- Connect your lab results and find healthcare appointments in ChatGPT
+- You can now connect your lab results from Labcorp and Quest Diagnostics to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to connect your lab results. Learn more about Health in ChatGPT.
+- We are also making it easier to find available doctor appointments through Zocdoc and lab appointments through Labcorp and Quest Diagnostics. Try a prompt like ‘help me find a PCP with available times this week’ then follow the link to book on Zocdoc, or ‘help me get a lipid panel near me tomorrow’ and book on the lab’s website. To learn more about finding appointments in ChatGPT, see: Searching the web with ChatGPT.
+- These updates are rolling out to ChatGPT Free, Go, Plus, and Pro users in the U.S.
+- December 8, 2026
+- Email your dot
+- You can now give your dot its own email address and send it tasks from your inbox. Forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT.
+- For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone.
+- You don’t need to connect your inbox. Your dot can only respond to emails and instructions from you.
+- To get started, ask your dot to set up an email address, or you can set it up from your dot’s profile on web and desktop.
+- Rolling out globally to ChatGPT Pro and Business plans. On Enterprise, email is off by default during the preview. Admins can turn it on for their workspace in Workspace settings.
+- Learn more about setting up and using your dot’s email
+- Real Estate Agent in ChatGPT
+- The Real Estate Agent plugin helps residential real estate agents prepare listing and marketing materials, compare properties, organize deal deadlines, and draft client follow-ups. Find Real Estate Agent in Plugins in ChatGPT, or browse the Real Estate collection for related tools.
+- Available on web and desktop for ChatGPT Free, Go, Plus, Pro, and ChatGPT Business Standard and Premium. Some workflows require a separate app connection or depend on the tools available in your account.
+- November 23, 2026
+- GPT-6.2, now in the chat tab
+- We’re rolling out a version of GPT-6.2, optimized for the chat tab, for Plus, Pro, Business and Enterprise tiers. It’s better at handling more complex requests that involve following detailed instructions or finding information online. If you’re comparing hotels for a weekend trip, it can help you weigh trade-offs like price and location and recommend the one that best fits your priorities.
+- It’s also better at knowing when to follow up. For example, if you ask whether something is on sale, ChatGPT can offer to let you know when the price drops.
+- Better at understanding images and following instructions
+- GPT‑6.2 is better at answering questions about the images you share. In our tests in the Chat tab, it scored 71.7% on image understanding, up from 47.4% for GPT‑6.
+- On especially challenging prompts, GPT-6.2 followed instructions 78.1% of the time, up from 62.5% for GPT-6.
+- At the lowest reasoning setting we tested, GPT‑6.2 scored 65% on an internal evaluation of expert-level tasks, up from 52% for GPT‑6.
+- GPT‑6.2 was also better at finding answers to difficult questions on the web. On an internal version of BrowseComp, it outperformed GPT‑6 at all four reasoning settings. At Extra high, GPT‑6.2 scored about 10 percentage points higher (64.5% vs. 54.4%).
+- Deploying GPT-6.2 safely
+- GPT‑6.2 shows significantly improved performance on our teen safety evaluations, with the largest gains in emotional reliance, disordered eating, and age-restricted goods, services, and dangerous activities. In evaluations of policy compliance in challenging conversations, responses met our safety policies 91–94% of the time, up from 77–80% for GPT‑6. Read more in our system card.
+- GPT‑6.2 starts rolling out globally to ChatGPT Plus, Pro, Business and Enterprise tiers today in the Chat tab. Enterprise availability depends on workplace admin settings. GPT‑6.2 in ChatGPT is powered by a version of GPT‑6.2 Sol for Plus, Pro, Business, and Enterprise tiers, and is tuned for everyday conversation. This update applies to the Chat experience in ChatGPT. The models powering Work and Codex are not changing as part of this release.
 
 ## Claude app
 
 Source: https://support.claude.com/en/articles/12138966-release-notes
 
-- New features and improvements across Claude.
-- Launch stage
-- BetaDeprecatedGenerally available
-- ClaudeClaude CodeClaude DuetClaude Managed AgentsClaude PlatformClaude ScienceClaude SecurityClaude Tag
-- Admin controlsArtifactsBrowser and computer useCode executionDesignExtended thinkingFast modeMemoryPluginsProjectsSafeguardsSecurity and complianceUsage and billingVoiceWeb search
-- Claude ConsoleClaude for Google WorkspaceClaude for Microsoft 365Claude in ChromeCLIDesktopIDEMobileSlackWeb
-- Claude FableClaude HaikuClaude MythosClaude OpusClaude Sonnet
-- Data scienceDesignEngineeringFinanceIT and adminsLegalMarketingOperationsSalesSecurity
-- Account type
-- APIEnterpriseIndividualTeam
-- Inference hooks can now check uploaded files
-- File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.
-- BetaSecurity and complianceClaude+2
-- Manage the Claude Platform with Terraform
-- The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.
-- BetaClaude PlatformClaude Managed Agents+3
-- Control mobile app access for your organization
-- Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.
-- Generally availableAdmin controlsClaude+4
-- Block files and email by sensitivity label, now generally available
-- Sensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.
-- Generally availablePluginsSecurity and compliance+6
-- Access to Claude Science is moving into Claude
-- Access to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.
-- BetaClaudeClaude Science+4
-- Claude Design has moved into Claude
-- Claude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.
-- ArtifactsDesignClaude+3
-- Claude Managed Agents for Amazon Bedrock is now available in beta
-- Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.
-- BetaClaude PlatformClaude Managed Agents+2
-- Claude is now available on Apple Watch
-- Talk with Claude from your wrist. Claude for Apple Watch is available on all plans.
-- Generally availableVoiceClaude+4
-- Claude auto-connect is now generally available
-- Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.
-- Generally availablePluginsAdmin controls+4
-- Nov 30, 2026
-- Plugins page starts rolling out to Team plans
-- The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.
-- Generally availablePluginsClaude+3
-- Claude Sonnet 4.5 is now retired
-- Requests to Claude Sonnet 4.5 on the Claude API now return an error. Move any app that still calls it to Claude Sonnet 5.5.
-- DeprecatedClaude PlatformClaude Sonnet+2
-- Projects is now in beta on Team and Enterprise
-- The new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.
-- BetaProjectsClaude+4
-- Nov 24, 2026
-- Claude Security plugin triages findings
-- The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.
-- BetaPluginsClaude Code+7
-- Claude Sonnet 4.6 leaves the model selector December 8
-- Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.
-- DeprecatedClaudeClaude Sonnet+1
-- Install Claude artifacts as apps
-- Install a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.
-- BetaArtifactsClaude+4
-- Quiz, translation, and link cards on mobile
-- The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.
-- Generally availableClaudeMobile
-- …and 11 more lines. Open the source page to read everything.
+- Get updates by RSS
+- Dec 13, 2026
+- Ask about your VS Code terminal
+- You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.
+- Claude CodeIDEEngineering
+- Dec 12, 2026
+- Also shipped this week: December 7–11
+- Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).
+- Dec 11, 2026
+- Dispatch in Claude Cowork is now retired
+- Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.
+- DeprecatedClaudeDesktop+3
+- Claude status page uptime now measured by successful requests
+- Uptime on the Claude status page is now calculated from the share of requests that succeed, reported separately for each Claude API model class, claude.ai, and Claude Code.
+- ClaudeClaude PlatformClaude Code
+- Dec 10, 2026
+- Accept artifact invites with your existing Claude account
+- You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.
+- ArtifactsClaudeIndividual
+- Claude Duet is out of research preview
+- Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.
+- ClaudeClaude DuetIndividual+1
+- Organization settings has a new menu
+- On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.
+- Admin controlsClaudeTeam+1
+- Admin API for project tags is now available
+- Claude Enterprise organizations can now set project tags from their own systems, in beta, so usage and cost reports group by the codes they already track.
+- BetaAdmin controlsClaude+2
+- Unified Claude now works with your own encryption keys
+- Unified Claude now works with customer-managed encryption keys (CMEK).
+- Generally availableSecurity and complianceClaude+3
+- Async tools let Claude keep working while tools run
+- Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.
+- Generally availableClaude PlatformClaude Managed Agents+2
+- Auto mode for custom tools in Claude Managed Agents
+- Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.
+- BetaSecurity and complianceClaude Platform+4
+- IP Allowlist API is now available in beta
+- Claude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.
+- BetaAdmin controlsSecurity and compliance+6
+- Explore is now in beta
+- Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.
+- BetaArtifactsClaude+2
+- Manage connector requests through the APIs
+- In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.
+- BetaPluginsAdmin controls+5
+- Security Center is now generally available
+- Security Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.
+- Generally availableSecurity and complianceAdmin controls+4
+- Compliance API now shows Microsoft Purview sensitivity labels in beta
+- In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.
+- BetaSecurity and complianceClaude+3
+- Microsoft 365 connector write tools turning on by default
+- Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.
+- Claude Tag in Slack is now generally available
+- Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.
+- Generally availableClaudeClaude Tag+3
+- Workload Authorization Grant is now available in beta
+- Give each agent in Claude Tag its own short-lived credential for your systems, in place of a shared API key.
+- BetaClaudeClaude Tag+2
+- …and 2 more lines. Open the source page to read everything.
 
 ## Claude API
 
 Source: https://platform.claude.com/docs/en/release-notes/overview.md
 
-- December 4, 2026
-- [File checks] for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.
-- December 3, 2026
-- We’ve launched the [Terraform provider] in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On [Claude Models on Google Cloud (Anthropic managed)] and [Claude Platform on AWS], you can manage [many of these resources]. On [Claude Managed Agents on Amazon Bedrock], you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address `anthropics/anthropic`.
-- December 1, 2026
-- We’ve launched [Claude Managed Agents] in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See [Claude Managed Agents for Amazon Bedrock].
-- November 30, 2026
-- The [Claude Enterprise Analytics API] now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at `GET /v1/organizations/analytics/projects`. The classic project usage endpoint reports classic projects only. See [How metrics are defined].
-- We’ve retired the Claude Sonnet 4.5 model (`claude-sonnet-4-5-20250929` and `claude-sonnet-4-5`) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See [Migrating from Claude Sonnet 4.5 or earlier]. To check which dates apply on other platforms, see [Model deprecations].
-- The [Compliance API] now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with `is_coordinated` set to `true` and IDs that start with `chan_`, and the remote session endpoints return their sessions. A new `project_ids[]` filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See [The new projects experience].
-- We’ve removed [fast mode] for Claude Opus 4.8. Requests to `claude-opus-4-8` with `speed: "fast"` now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove `speed` from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep `speed: "fast"`. See [Migrating to Claude Opus 5.5 from Claude Opus 4.8] and [Availability of fast mode].
-- In Claude Managed Agents, update each agent that sets `speed: "fast"` on Claude Opus 4.8 (see [Update semantics]). To stay on that model, send a `model` object that leaves out `speed` and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in [When a model is retired].
-- If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. [Fallback for fast mode requests] says what to set for `speed` with server-side fallback and with the SDK middleware.
-- November 13, 2026
-- The Compliance API [Activity Feed] no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See [Activities that belong to an account] for the full list and for how verifying a domain can affect SSO.
-- We’ve launched **Claude Fable 5.2** (`claude-fable-5-2`) and **Claude Mythos 5.2** (`claude-mythos-5-2`), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the [Cyber Verification Program]. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, [Amazon Bedrock (`bedrock-runtime`)], [Claude Platform on AWS], [Claude Models on Google Cloud (Anthropic managed)], [Claude Models on Google Cloud (Google managed)], and [Claude in Microsoft Foundry]. See [What’s new in Claude Fable 5.2], the [Claude Fable 5.2 and Claude Mythos 5.2 migration guide], and [Prompting Claude Fable 5.2].
-- Four changes from Claude Fable 5.1 can break code on these models. With `prefix_mismatch_behavior` unset, a request that fails the [prefix check] gets a 400 error on every account. Before you switch, [check whether your code changes `system`, `tools`, or earlier messages]. No other model reads their thinking blocks, so the API [drops those blocks on a switch], with no error. The earlier `computer_20251124` tool returns a 400 error everywhere except Amazon Bedrock, so [move to the computer use toolset]. As [advisor tool] executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.
-- Thinking blocks from both models [work only in the account that produced them] or in an account linked to it. Both models require [30-day data retention] and aren’t available under zero data retention unless expressly authorized by Anthropic.
-- With the `thinking-binding-controls-2026-08-01` beta header, `input_transformations` gains a second entry type, `thinking_mismatch_allowed`. It names a thinking block that failed the [prefix check] but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to `system`, `tools`, or earlier messages before you enforce the check with [`prefix_mismatch_behavior`]. See [Watch production traffic].
-- Thinking blocks from Claude Fable 5.1 and Claude Mythos 5.1 are [preserved across turns] only for the model that produced them or a newer one. The API drops a block replayed to an earlier model. On Claude Fable 5.1, the API also [checks that nothing before a block has changed]. If `system`, `tools`, or an earlier message changed, replaying the block returns a 400 error for accounts that are new on or after August 31, 2026. On Claude Models on Google Cloud (Google managed) and Amazon Bedrock, that [goes by first use of any Claude model there]. The `thinking-binding-controls-2026-08-01` beta header reports dropped blocks in an `input_transformations` response field. It also lets you [set `prefix_mismatch_behavior`] to reject or drop blocks that fail the check.
-- You can now create **personal keys** and **service account keys** in the Claude Console. They act as you or as a [service account], with that account’s permissions. They stop working when you leave the organization or the service account is archived. These keys let organization admins more easily track usage for each account and ensure key usage is legitimate. You can scope one of these keys to a single workspace or to the organization. A key scoped to the organization [works on admin endpoints and in any workspace] where its account is a member and can use the API. Workspace API keys remain supported as a legacy option. See [Key types] on the Developer API keys page.
-- We’ve added the `anthropic-workspace-id` response header to the Claude API. It carries the `wrkspc_`-prefixed ID of the workspace that the request’s API key or access token resolved to, including your organization’s default workspace. See [Identify the workspace behind an API response].
-- You can now set an expiration when you create an API key or an Admin API key. You create them on the Claude Console’s [API keys] and [Admin keys] pages. Choose a preset, a custom duration, or **Never**. For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key’s expiration in the `expires_at` field of [List API Keys]. See [Key expiration] in the Developer API keys guide.
+- December 11, 2026
+- The [Compliance API] can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See [Delete a project or file in the new projects experience].
+- December 10, 2026
+- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See [Classify Claude Enterprise usage and cost with project tags].
+- The API emits [`anthropic.messages.create`] spans for the requests in a [Message Batch] when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a `traceparent` header with the sampled flag off.
+- December 9, 2026
+- We’ve added permission policies to custom tools in Claude Managed Agents. Use `auto` to have the server check each call or `always_ask` to approve each one yourself. In your application, run only the calls that are allowed. API responses now show `always_allow` on custom tools with no policy, so [update `ant`] before your next `ant apply`. See [Custom tools].
+- You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See [Manage the IP allowlist with the Admin API] for the credentials, the beta header, and the limits.
+- We’ve launched [async tools] on the Messages API. Your application can now answer a slow tool call right away with a `tool_result` block whose `status` is `"running"`. Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in `tools`, and Claude calls it when it has nothing else to do or say until a result arrives. See [API support for async tools] for the platforms and models that support them. To check a model in code on the Claude API, read its `capabilities.async_tools.supported` value from the [Models API]. To get the types, update to the [latest version of the SDK].
+- A Compliance Access Key with the `read:compliance_org_data` scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The [Activity Feed] records the approvals, denials, and blocks that Enterprise Admin API keys make. See [Read connectors and connector requests].
+- The Compliance API [Activity Feed] now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See [Microsoft Purview sensitivity labels (MIP labels)].
+- We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set `async_tools` to `{"type": "enabled"}` when you create a session. Async tools change how your client answers tool calls, so read [Async tools in Claude Managed Agents] first.
+- API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the `ant` CLI as an admin, or use a service account’s `org:admin` token. With a sign-in or a token, leave `ANTHROPIC_API_KEY` unset. See [Admin API and CLI].
+- Security center is out of beta for Claude Enterprise organizations. See [Security posture in the Compliance API].
+- You can now [pause an agent] in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
+- We’ve added [workload authorization grants] in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
+- December 8, 2026
+- [Centralized Management] is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See [Keys under Centralized Management].
+- Compliance API keys restricted to one organization can read more of the [Activity Feed]. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than `limit` activities, so keep paging until `has_more` is `false`. See [Activities copied to each organization].
+- We’ve launched [workload authorization grants] in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, [request access].
+- The Compliance API’s [remote session list] can now return only the sessions with activity since a given time: use `order_by=updated_at` with `updated_at.gte` or `updated_at.gt`. See [Poll for sessions with new activity].
+- The [Compliance API] Activity Feed now records a `system_actor` on memory activities from Anthropic’s bulk migration off the [legacy memory experience]. The actor’s `service` is `memory-migration`. These memory activities used to have a `user_actor` for the user who owns the memory. The change did not relabel activities that were already recorded. See [Understand the Activity object].
 
 ## OpenAI API
 
 Source: https://developers.openai.com/api/docs/changelog
 
-- December, 2026
-- Feature · API: v1/organization · API: v1/organization/service_tier_settings · API: v1/organization/api_key_settings
-- Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.
-- Manage these settings through the [Admin API], the [OpenAI CLI], supported [OpenAI SDKs], or the [OpenAI Terraform provider].
-- Released [Health alerts] which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.
-- DALL·E model snapshots `dall-e-2` and `dall-e-3` were deprecated and removed from the API on May 12, 2026. See the [image generation guide] for supported models.
+- Feature · Model: gpt-6.3-astra · API: v1/responses · API: v1/chat/completions
+- [GPT-6.3 Astra] is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can [send audio directly] and ask about speech or other sounds without transcribing the recording first.
+- See how to [migrate from GPT-6.2 Astra].
+- Feature · Model: gpt-6.3-astra · API: v1/responses
+- Use the [video understanding tool] (`video_read`) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.
+- [Persistent reasoning] is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and try another approach.
+- Feature · Model: gpt-6.3-astra-healthcare · Model: gpt-6.1-terra-healthcare · Model: gpt-6-luna-healthcare · API: v1/responses
+- [Eligible customers] can now use [Healthcare model configurations] for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API. When these models use [web search], they search a dedicated index of medical sources.
+- Feature · API: v1/organization/text_watermarking · API: v1/organization/projects/{project_id}/text_watermarking
+- If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output. Projects inherit the [organization default] unless you [set a project override].
+- Released [OpenAI Java SDK 5.0] with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.
+- Released [OpenAI Go SDK 4.0] with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.
+- Released [OpenAI Ruby SDK 1.0] with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.
 
 ## Next step
 
