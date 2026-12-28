@@ -10,13 +10,45 @@ Data scienceDesignEngineeringFinanceIT and adminsLegalMarketingOperationsSalesSe
 Account type
 APIEnterpriseIndividualTeam
 Get updates by RSS
+Dec 22, 2026
+Projects can now message each other
+You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.
+BetaProjectsClaude+2
+Dec 21, 2026
+You can now choose a model and effort level in Claude Duet
+Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.
+ClaudeClaude DuetIndividual+1
+Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6
+Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take.
+Claude PlatformClaude OpusClaude Sonnet+2
+Claude Opus 5.6 and data retention
+How data retention works with Opus 5.6 for businesses. Consumer plans don't change.
+Claude PlatformClaude OpusEngineering+1
+Thinking is always on in Claude Sonnet 5.6
+Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.
+Claude PlatformClaude SonnetEngineering+1
+Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6
+Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.
+Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6
+On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude's thinking now arrives all at once.
+Introducing Claude 3D Builds, now in beta
+Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.
+BetaClaudeIndividual
+Claude Opus 5.6 and Claude Sonnet 5.6
+Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.
+Generally availableClaudeClaude Platform+7
+Admin API now returns Claude Academy enrollments
+Through the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.
+Generally availableAdmin controlsClaude+2
+The experimental advisor in Claude Code turns off in January
+Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.
+DeprecatedClaude CodeIndividual+3
 Dec 19, 2026
 Also shipped this week: December 14–18
 Developers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.
 Dec 18, 2026
 Privacy mode for Personal Finance is now available
 You can now open Personal Finance, in beta, without showing your balances to everyone nearby.
-BetaClaudeIndividual
 Transfer files with connectors
 Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.
 Generally availablePluginsClaude+4
@@ -38,34 +70,3 @@ Browser and computer useClaudeEnterprise+2
 Have Claude find verification codes on Team plans
 On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.
 Browser and computer useClaudeIndividual+1
-Project tags is now generally available
-Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.
-Generally availableAdmin controlsUsage and billing+5
-Skills from MCP servers are now generally available
-Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.
-Generally availablePluginsClaude+5
-Dec 17, 2026
-Claude Sheets is now generally available
-Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.
-Generally availableArtifactsClaude+3
-Claude Whiteboards is now generally available
-Claude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available.
-Claude Motion is now generally available
-Claude Motion is now generally available on Team and Enterprise plans: animate your charts, text, shapes, and images, then change any word, number, or timing.
-Generally availableArtifactsClaude+2
-Claude Data certified queries and live sharing now generally available
-Certified queries and live sharing in Claude Data are now out of beta.
-Smart Reports MCP is now available in beta
-Smart Reports MCP lets Claude Enterprise admins ask Claude in a chat how their organization uses Claude.
-BetaAdmin controlsSecurity and compliance+4
-Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
-Companies building products on Claude can now offer their eligible customers zero data retention with Enterprise Frontier Safeguards, now in beta.
-BetaSecurity and complianceSafeguards+3
-Dictate with quick write
-Quick write, now rolling out in beta, lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11), and what you say is typed where your cursor is.
-BetaVoiceClaude+2
-Claude can now translate conversations out loud
-With live translation, now in beta, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you.
-BetaVoiceClaude+1
-Usage and estimated spend views are now available in Claude for Government
-Organization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.
